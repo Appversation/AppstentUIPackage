@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AppstentUI",
-            url: "https://github.com/Appversation/AppstentUIPackage/releases/download/2.2.6/AppstentUI.xcframework.zip",
-            checksum: "86d321652b22a62518c798d3ac73db0356f50d6b60ea139ceda3a4634bd4cbad"
+            url: "https://github.com/Appversation/AppstentUIPackage/releases/download/2.2.7/AppstentUI.xcframework.zip",
+            checksum: "e074f2b8f828803a2d9f3193d9ef94d79f40c068c0ec2b0a607cfa6fa9b65b2d"
         )
     ]
 )
